@@ -26,7 +26,7 @@ slopsquatting](https://www.breachfix.dev/blog/package-hallucination-slopsquattin
 ## See it in action
 
 - [Sample security scan report](https://www.breachfix.dev/sample-report)
-- [What a security test costs](https://www.breachfix.dev/what-a-security-test-costs)
+- [What a security test costs](https://www.breachfix.dev/blog/what-a-security-test-costs)
 
 ---
 
