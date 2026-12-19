@@ -10,6 +10,7 @@ Security audits and automated vulnerability scanning for apps built with AI codi
 - **Free scan** — checks anything a public visitor can already see: exposed API keys, missing security headers, common misconfigurations. No login, no signup, takes about a minute.
 - **Deep scan** — also checks authenticated areas, using a test login you control.
 - **Manual audit** — a security engineer tests your app the way a hacker (or an annoyed user) would, fixes what they find, and retests it before you launch. Fixed price from $1,500, one free retest included.
+- Stuck on a Lovable/Bolt/v0/Cursor/Replit app before launch? Launch help — from $500, quote-based.
 
 ## Why this exists
 
